@@ -1,6 +1,6 @@
 # Physics Manager
 
-We need one. I think we should try and implement something that game entities can register with and then don't work about anymore. Register yourself with the physics manager, give it a bit mask on what other things you collide with, and then provide a callback if a collision occurs.
+We need one. I think we should try and implement something that game entities can register with and then don't worry about anymore. Register yourself with the physics manager, give it a bit mask on what other things you collide with, and then provide a callback if a collision occurs.
 
 this.game.physics.add(tank1, 0x05, myTankPhysicsCallback); //collides with objects of 0x01 and 0x04 only
 this.game.physics.add(ball, 0x01, myBallPhysicsCallback); //collides with objects of 0x01 only
